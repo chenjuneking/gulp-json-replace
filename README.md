@@ -1,3 +1,5 @@
+
+
 # gulp-json-replace
 > Replace string from a json file.
 
@@ -104,7 +106,7 @@ gulp.task('json-replace', function() {
 
 ## API
 
-### replace(options)
+### jReplacer(options)
 
 #### options
 Type: `Object`
